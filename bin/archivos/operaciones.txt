@@ -1,0 +1,509 @@
+
+Carga inicial del sistema terminada (15:38 - 05/08/2025)
+Estado del sistema (15:38 - 05/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Se agregó la ciudad general roca (16:53 - 05/08/2025)
+
+Se agregó la tuberia (GR8332, BO3013) (16:54 - 05/08/2025)
+
+Se consultó por un listado de las ciudades ordenadas por consumo de agua anual de mayor a menor para el año 2015 (16:55 - 05/08/2025)
+
+Se consultó por el camino que pasa por la mínima cantidad de ciudades desde general roca hasta Bosquemonte (16:57 - 05/08/2025)
+
+Carga inicial del sistema terminada (20:59 - 05/08/2025)
+Estado del sistema (20:59 - 05/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Se agregó la ciudad general roca (21:00 - 05/08/2025)
+
+Se agregó la ciudad Cervantes (21:04 - 05/08/2025)
+
+Se cargaron los habitantes por meses del año 2024 de la ciudad Cervantes (21:06 - 05/08/2025)
+
+Se consultó por un listado de las ciudades ordenadas por consumo de agua anual de mayor a menor para el año 2024 (21:07 - 05/08/2025)
+
+Se cargaron los habitantes por meses del año 2024 de la ciudad general roca (21:08 - 05/08/2025)
+
+Se consultó por un listado de las ciudades ordenadas por consumo de agua anual de mayor a menor para el año 2024 (21:08 - 05/08/2025)
+
+Se agregó la tuberia (GR3882, CV3881) (21:14 - 05/08/2025)
+
+Se agregó la tuberia (CV3881, GR3882) (21:19 - 05/08/2025)
+
+Se agregó la tuberia (GR3882, PI3006) (21:39 - 05/08/2025)
+
+Se agregó la tuberia (PI3006, CV3881) (21:43 - 05/08/2025)
+
+Se consultó por el camino que tenga la tuberia con el menor caudal máximo de todos los posibles caminos desde general roca hasta Cervantes (21:44 - 05/08/2025)
+
+Se modificó el caudal máximo de la tuberia (GR3882, CV3881) (21:44 - 05/08/2025)
+
+Se consultó por el camino que tenga la tuberia con el menor caudal máximo de todos los posibles caminos desde general roca hasta Cervantes (21:45 - 05/08/2025)
+
+Se eliminó la tuberia (GR3882, CV3881) (21:46 - 05/08/2025)
+
+Se agregó la tuberia (GR3882, CV3881) (21:46 - 05/08/2025)
+
+Se consultó por el camino que tenga la tuberia con el menor caudal máximo de todos los posibles caminos desde general roca hasta Cervantes (21:46 - 05/08/2025)
+
+Se eliminó la tuberia (GR3882, CV3881) (21:52 - 05/08/2025)
+
+Se consultó por el camino que tenga la tuberia con el menor caudal máximo de todos los posibles caminos desde general roca hasta Cervantes (21:52 - 05/08/2025)
+
+Se modificó el estado de la tuberia (GR3882, PI3006) (21:52 - 05/08/2025)
+
+Se consultó por el camino que tenga la tuberia con el menor caudal máximo de todos los posibles caminos desde general roca hasta Cervantes (21:53 - 05/08/2025)
+
+Ejecución del sistema terminada (21:53 - 05/08/2025)
+Estado del sistema (21:53 - 05/08/2025)
+Ciudades
+piedraluna (alt: 4) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 3) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 2) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 1) -> HI: - HD: cervantes
+cervantes (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 2) -> HI: maravélica HD: neufuén
+maravélica (alt: 1) -> HI: general roca HD: -
+general roca (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+CV3881 -> GR3882 (2000.0)
+GR3882 -> PI3006 (15000.0)
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> CV3881 (18000.0), SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (GR3882, PI3006)=En diseño, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (PI3006, CV3881)=Activo, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (CV3881, GR3882)=En diseño, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (11:02 - 06/08/2025)
+Estado del sistema (11:02 - 06/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (11:43 - 06/08/2025)
+Estado del sistema (11:43 - 06/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (11:45 - 06/08/2025)
+Estado del sistema (11:45 - 06/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (11:45 - 06/08/2025)
+Estado del sistema (11:45 - 06/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (12:45 - 06/08/2025)
+Estado del sistema (12:45 - 06/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Se consultó por las ciudades cuyo nombre se encuentre enntre bosquemonte yventisquero alto, y cuyo consumo de agua en un mes y año se encuentre entre 24000.0 y 300000.0 (12:50 - 06/08/2025)
+
+Carga inicial del sistema terminada (12:52 - 06/08/2025)
+Estado del sistema (12:52 - 06/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (22:57 - 07/08/2025)
+Estado del sistema (22:57 - 07/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (23:02 - 07/08/2025)
+Estado del sistema (23:02 - 07/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (23:17 - 07/08/2025)
+Estado del sistema (23:17 - 07/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
+
+Carga inicial del sistema terminada (23:40 - 07/08/2025)
+Estado del sistema (23:40 - 07/08/2025)
+Ciudades
+piedraluna (alt: 3) -> HI: fuenteluz HD: solandina
+fuenteluz (alt: 2) -> HI: cieloflor HD: monteaurora
+cieloflor (alt: 1) -> HI: bosquemonte HD: cupral-có
+bosquemonte (alt: 0) -> HI: - HD: -
+cupral-có (alt: 0) -> HI: - HD: -
+monteaurora (alt: 1) -> HI: maravélica HD: neufuén
+maravélica (alt: 0) -> HI: - HD: -
+neufuén (alt: 0) -> HI: - HD: -
+solandina (alt: 2) -> HI: rionegra HD: valleverde
+rionegra (alt: 0) -> HI: - HD: -
+valleverde (alt: 1) -> HI: terraviva HD: ventisquero alto
+terraviva (alt: 0) -> HI: - HD: -
+ventisquero alto (alt: 0) -> HI: - HD: -
+
+Mapa
+VE3011 -> CI3012 (576.6), NE3001 (683.8), MA3003 (852.2), VA3007 (782.3), BO3013 (1109.4), FU3010 (1168.4)
+VA3007 -> MA3003 (1151.7), MO3008 (1371.9), PI3006 (638.3), CC3002 (646.8)
+MA3003 -> CC3002 (1299.4), NE3001 (1358.2), TE3005 (684.3), MO3008 (1211.9), VA3007 (862.5), PI3006 (990.7)
+NE3001 -> RI3009 (842.7), PI3006 (1212.3)
+BO3013 -> NE3001 (1146.2)
+CI3012 -> TE3005 (1465.0), VA3007 (1153.0), BO3013 (1466.0), FU3010 (959.7)
+CC3002 -> MA3003 (1310.7), SO3004 (1301.2), VA3007 (1462.1)
+RI3009 -> NE3001 (866.0), MO3008 (1303.4)
+TE3005 -> MO3008 (600.2), FU3010 (725.9), CC3002 (914.1)
+PI3006 -> SO3004 (746.2)
+MO3008 -> PI3006 (756.1), FU3010 (1038.2), NE3001 (1158.5), TE3005 (1285.2)
+FU3010 -> PI3006 (1381.3)
+SO3004 -> CC3002 (710.2), MA3003 (949.1), MO3008 (1144.5)
+
+Tuberias
+{(NE3001, PI3006)=En reparación, (MO3008, TE3005)=En reparación, (CI3012, TE3005)=En reparación, (SO3004, MO3008)=Activo, (VE3011, MA3003)=Inactivo, (TE3005, CC3002)=Activo, (BO3013, NE3001)=Inactivo, (RI3009, MO3008)=Activo, (CI3012, VA3007)=En reparación, (MO3008, FU3010)=Inactivo, (VE3011, VA3007)=Activo, (TE3005, MO3008)=En diseño, (CC3002, SO3004)=Activo, (VE3011, NE3001)=En diseño, (VE3011, FU3010)=Inactivo, (VA3007, CC3002)=Activo, (VE3011, CI3012)=En diseño, (SO3004, CC3002)=Inactivo, (CC3002, VA3007)=En diseño, (MA3003, PI3006)=Inactivo, (CI3012, FU3010)=Activo, (CC3002, MA3003)=En reparación, (MO3008, NE3001)=Inactivo, (PI3006, SO3004)=Inactivo, (MA3003, VA3007)=Inactivo, (CI3012, BO3013)=En diseño, (MA3003, CC3002)=Inactivo, (MO3008, PI3006)=En diseño, (VA3007, PI3006)=Activo, (VA3007, MO3008)=En diseño, (MA3003, TE3005)=Activo, (MA3003, NE3001)=En reparación, (VE3011, BO3013)=Activo, (RI3009, NE3001)=En reparación, (TE3005, FU3010)=Inactivo, (MA3003, MO3008)=En reparación, (SO3004, MA3003)=Activo, (FU3010, PI3006)=Inactivo, (NE3001, RI3009)=En diseño, (VA3007, MA3003)=En diseño}
